@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-03T09:49:37.385Z",
+  "generatedAt": "2026-10-05T11:24:04.235Z",
   "window": "30d",
   "basis": "views",
   "entries": [
@@ -12,8 +12,8 @@
       "share": 1
     },
     {
-      "id": "hqbase",
-      "share": 1
+      "id": "stashbase",
+      "share": 0.5
     }
   ]
 }
