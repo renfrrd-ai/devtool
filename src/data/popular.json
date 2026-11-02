@@ -1,19 +1,11 @@
 {
-  "generatedAt": "2026-10-05T11:24:04.235Z",
+  "generatedAt": "2026-11-02T12:17:27.529Z",
   "window": "30d",
   "basis": "views",
   "entries": [
     {
-      "id": "trueluk",
-      "share": 1
-    },
-    {
-      "id": "drizzle",
-      "share": 1
-    },
-    {
       "id": "stashbase",
-      "share": 0.5
+      "share": 1
     }
   ]
 }
