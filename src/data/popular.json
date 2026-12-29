@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-09T17:51:24.938Z",
+  "generatedAt": "2026-12-29T12:23:56.865Z",
   "window": "30d",
   "basis": "views",
   "entries": [
     {
       "id": "axiom",
+      "share": 1
+    },
+    {
+      "id": "grafana",
+      "share": 1
+    },
+    {
+      "id": "betterstack",
       "share": 1
     }
   ]
